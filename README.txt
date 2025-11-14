@@ -13,20 +13,10 @@ How to compile & run (example for Fig1):
   javac *.java
   java Main
 
-Each folder contains a Main.java demonstrating behavior and terminal output.
-Below are the captured outputs from running each Main on the system used to generate this package.
 
 
-Captured outputs:
 
---- Fig1_CloudProviders ---
-ERROR: [Errno 2] No such file or directory: 'javac'
 
---- Fig2_TransportComposition ---
-ERROR: [Errno 2] No such file or directory: 'javac'
-
---- Fig3_CompanyEmployees ---
-ERROR: [Errno 2] No such file or directory: 'javac'
 
 --- Fig4_OrderShipping ---
 ERROR: [Errno 2] No such file or directory: 'javac'
